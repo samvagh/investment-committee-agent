@@ -1,0 +1,333 @@
+{
+  "run_id": "f0379937-cca1-4333-956f-61bd55292721",
+  "opportunity_id": "PE-2026-001",
+  "recommendation": "DEFER",
+  "overall_score": 6.99,
+  "confidence": 0.91,
+  "executive_summary": "The opportunity scored 7.0/10. The system identified 2 high-severity findings and 2 required conditions. This is an advisory output for human review.",
+  "conditions": [
+    "Complete largest-customer retention and loss scenario analysis",
+    "Close all required diligence workstreams"
+  ],
+  "challenge_questions": [
+    "What breaks first in the downside case, and how much liquidity remains?",
+    "Which underwriting assumption has the weakest independent evidence?",
+    "What must be true for the exit case without multiple expansion?"
+  ],
+  "findings": [
+    {
+      "skill": "market_analysis",
+      "category": "market_growth",
+      "statement": "Underlying market growth is 9.0%.",
+      "severity": "LOW",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source_id": "market_note",
+          "excerpt": "Synthetic third-party market study estimates 9% category growth.",
+          "quality": 0.7
+        }
+      ],
+      "action": null
+    },
+    {
+      "skill": "financial_quality",
+      "category": "margin",
+      "statement": "EBITDA margin is 35.0%.",
+      "severity": "LOW",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "source_id": "financials",
+          "excerpt": "Revenue 120.0; EBITDA 42.0",
+          "quality": 0.95
+        }
+      ],
+      "action": null
+    },
+    {
+      "skill": "financial_quality",
+      "category": "leverage",
+      "statement": "Debt leverage is 5.5x EBITDA.",
+      "severity": "MEDIUM",
+      "confidence": 0.98,
+      "evidence": [
+        {
+          "source_id": "financials",
+          "excerpt": "Debt 231.0; EBITDA 42.0",
+          "quality": 0.95
+        }
+      ],
+      "action": "Validate downside debt-service capacity."
+    },
+    {
+      "skill": "valuation_review",
+      "category": "multiple_assumption",
+      "statement": "Underwriting assumes +0.0x multiple change from entry to exit.",
+      "severity": "LOW",
+      "confidence": 0.95,
+      "evidence": [
+        {
+          "source_id": "underwriting",
+          "excerpt": "Entry 12.0x; exit 12.0x",
+          "quality": 0.9
+        }
+      ],
+      "action": null
+    },
+    {
+      "skill": "risk_assessment",
+      "category": "customer_concentration",
+      "statement": "Largest-customer concentration is 32.0% of revenue.",
+      "severity": "HIGH",
+      "confidence": 0.9,
+      "evidence": [
+        {
+          "source_id": "commercial_dd",
+          "excerpt": "Synthetic commercial diligence indicates the largest customer represents 32% of revenue.",
+          "quality": 0.75
+        }
+      ],
+      "action": "Obtain retention evidence and model loss of the largest customer."
+    },
+    {
+      "skill": "diligence_completeness",
+      "category": "missing_diligence",
+      "statement": "Cyber diligence is incomplete.",
+      "severity": "HIGH",
+      "confidence": 1.0,
+      "evidence": [
+        {
+          "source_id": "diligence_tracker",
+          "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+          "quality": 1.0
+        }
+      ],
+      "action": "Complete and approve cyber diligence before final decision."
+    },
+    {
+      "skill": "diligence_completeness",
+      "category": "missing_diligence",
+      "statement": "Management diligence is incomplete.",
+      "severity": "MEDIUM",
+      "confidence": 1.0,
+      "evidence": [
+        {
+          "source_id": "diligence_tracker",
+          "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+          "quality": 1.0
+        }
+      ],
+      "action": "Complete and approve management diligence before final decision."
+    },
+    {
+      "skill": "diligence_completeness",
+      "category": "missing_diligence",
+      "statement": "Technology diligence is incomplete.",
+      "severity": "MEDIUM",
+      "confidence": 1.0,
+      "evidence": [
+        {
+          "source_id": "diligence_tracker",
+          "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+          "quality": 1.0
+        }
+      ],
+      "action": "Complete and approve technology diligence before final decision."
+    }
+  ],
+  "human_approval_required": true,
+  "trace": {
+    "run_id": "f0379937-cca1-4333-956f-61bd55292721",
+    "created_at": "2026-08-01T00:25:22.566879Z",
+    "opportunity_id": "PE-2026-001",
+    "provider": "deterministic",
+    "plan": [
+      "market_analysis",
+      "financial_quality",
+      "valuation_review",
+      "risk_assessment",
+      "diligence_completeness"
+    ],
+    "results": [
+      {
+        "skill_name": "market_analysis",
+        "skill_version": "1.0.0",
+        "score": 8.0,
+        "summary": "Assesses market attractiveness and structural growth.",
+        "findings": [
+          {
+            "skill": "market_analysis",
+            "category": "market_growth",
+            "statement": "Underlying market growth is 9.0%.",
+            "severity": "LOW",
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "source_id": "market_note",
+                "excerpt": "Synthetic third-party market study estimates 9% category growth.",
+                "quality": 0.7
+              }
+            ],
+            "action": null
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "skill_name": "financial_quality",
+        "skill_version": "1.0.0",
+        "score": 8.6,
+        "summary": "Evaluates growth, margin quality, and leverage.",
+        "findings": [
+          {
+            "skill": "financial_quality",
+            "category": "margin",
+            "statement": "EBITDA margin is 35.0%.",
+            "severity": "LOW",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "source_id": "financials",
+                "excerpt": "Revenue 120.0; EBITDA 42.0",
+                "quality": 0.95
+              }
+            ],
+            "action": null
+          },
+          {
+            "skill": "financial_quality",
+            "category": "leverage",
+            "statement": "Debt leverage is 5.5x EBITDA.",
+            "severity": "MEDIUM",
+            "confidence": 0.98,
+            "evidence": [
+              {
+                "source_id": "financials",
+                "excerpt": "Debt 231.0; EBITDA 42.0",
+                "quality": 0.95
+              }
+            ],
+            "action": "Validate downside debt-service capacity."
+          }
+        ],
+        "metadata": {
+          "ebitda_margin_pct": 35.0,
+          "leverage_x": 5.5
+        }
+      },
+      {
+        "skill_name": "valuation_review",
+        "skill_version": "1.0.0",
+        "score": 6.0,
+        "summary": "Tests entry valuation and exit-multiple dependency.",
+        "findings": [
+          {
+            "skill": "valuation_review",
+            "category": "multiple_assumption",
+            "statement": "Underwriting assumes +0.0x multiple change from entry to exit.",
+            "severity": "LOW",
+            "confidence": 0.95,
+            "evidence": [
+              {
+                "source_id": "underwriting",
+                "excerpt": "Entry 12.0x; exit 12.0x",
+                "quality": 0.9
+              }
+            ],
+            "action": null
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "skill_name": "risk_assessment",
+        "skill_version": "1.0.0",
+        "score": 6.5,
+        "summary": "Ranks financial and commercial risks.",
+        "findings": [
+          {
+            "skill": "risk_assessment",
+            "category": "customer_concentration",
+            "statement": "Largest-customer concentration is 32.0% of revenue.",
+            "severity": "HIGH",
+            "confidence": 0.9,
+            "evidence": [
+              {
+                "source_id": "commercial_dd",
+                "excerpt": "Synthetic commercial diligence indicates the largest customer represents 32% of revenue.",
+                "quality": 0.75
+              }
+            ],
+            "action": "Obtain retention evidence and model loss of the largest customer."
+          }
+        ],
+        "metadata": {}
+      },
+      {
+        "skill_name": "diligence_completeness",
+        "skill_version": "1.0.0",
+        "score": 5.714285714285714,
+        "summary": "Checks required workstreams against policy.",
+        "findings": [
+          {
+            "skill": "diligence_completeness",
+            "category": "missing_diligence",
+            "statement": "Cyber diligence is incomplete.",
+            "severity": "HIGH",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "source_id": "diligence_tracker",
+                "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+                "quality": 1.0
+              }
+            ],
+            "action": "Complete and approve cyber diligence before final decision."
+          },
+          {
+            "skill": "diligence_completeness",
+            "category": "missing_diligence",
+            "statement": "Management diligence is incomplete.",
+            "severity": "MEDIUM",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "source_id": "diligence_tracker",
+                "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+                "quality": 1.0
+              }
+            ],
+            "action": "Complete and approve management diligence before final decision."
+          },
+          {
+            "skill": "diligence_completeness",
+            "category": "missing_diligence",
+            "statement": "Technology diligence is incomplete.",
+            "severity": "MEDIUM",
+            "confidence": 1.0,
+            "evidence": [
+              {
+                "source_id": "diligence_tracker",
+                "excerpt": "Completed: ['commercial', 'financial', 'legal', 'tax']",
+                "quality": 1.0
+              }
+            ],
+            "action": "Complete and approve technology diligence before final decision."
+          }
+        ],
+        "metadata": {
+          "missing": [
+            "cyber",
+            "management",
+            "technology"
+          ]
+        }
+      }
+    ],
+    "guardrail_events": [
+      "Customer concentration threshold exceeded: 30%",
+      "Required diligence is incomplete"
+    ]
+  }
+}

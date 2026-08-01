@@ -1,0 +1,41 @@
+cases:
+  - name: incomplete_diligence_requires_deferral
+    acceptable_recommendations: [DEFER]
+    opportunity:
+      opportunity_id: EVAL-001
+      name: Concentrated Software Co
+      strategy: buyout
+      sector: software
+      geography: US
+      enterprise_value_m: 500
+      revenue_m: 120
+      ebitda_m: 40
+      debt_m: 240
+      revenue_growth_pct: 12
+      entry_multiple_x: 12.5
+      customer_concentration_pct: 35
+      market_growth_pct: 7
+      expected_hold_years: 5
+      expected_exit_multiple_x: 12.5
+      diligence_completed: [commercial, financial]
+      source_notes: {market: synthetic, customers: synthetic}
+  - name: complete_case_is_conditional
+    acceptable_recommendations: [APPROVE_WITH_CONDITIONS]
+    opportunity:
+      opportunity_id: EVAL-002
+      name: Stable Services Co
+      strategy: buyout
+      sector: business services
+      geography: US
+      enterprise_value_m: 300
+      revenue_m: 100
+      ebitda_m: 30
+      debt_m: 90
+      revenue_growth_pct: 10
+      entry_multiple_x: 10
+      customer_concentration_pct: 10
+      market_growth_pct: 5
+      expected_hold_years: 5
+      expected_exit_multiple_x: 9
+      diligence_completed: [commercial, financial, legal, tax, cyber, technology, management]
+      source_notes: {market: synthetic, customers: synthetic}

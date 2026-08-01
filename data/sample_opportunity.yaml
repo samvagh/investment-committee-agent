@@ -1,0 +1,23 @@
+opportunity_id: PE-2026-001
+name: Northstar Claims Analytics
+strategy: middle-market buyout
+sector: insurance technology
+geography: North America
+enterprise_value_m: 504
+revenue_m: 120
+ebitda_m: 42
+debt_m: 231
+revenue_growth_pct: 16
+entry_multiple_x: 12
+customer_concentration_pct: 32
+market_growth_pct: 9
+expected_hold_years: 5
+expected_exit_multiple_x: 12
+diligence_completed:
+  - commercial
+  - financial
+  - legal
+  - tax
+source_notes:
+  market: "Synthetic third-party market study estimates 9% category growth."
+  customers: "Synthetic commercial diligence indicates the largest customer represents 32% of revenue."
